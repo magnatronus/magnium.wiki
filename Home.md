@@ -1,0 +1,3 @@
+Welcome to the magnium wiki!
+
+Hopefully this will contain much needed documentation - watch this space.....
