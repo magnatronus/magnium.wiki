@@ -10,4 +10,11 @@ As long as you have first set up and initialised a Magnium Workspace, this will 
 # Project Overview
 ![Project Directory Structure](http://images.spiralarm.uk/projectdirs.png)
 
+There are 3 main directories in a Magnium prpject:
+ * app . - this is where all the app source code should be put
+ * assets - these are all the assets for the project (images, files etc.)
+ * themes - this will have a default.js theme in and is where you can create skins for your project
+
+
+
 
