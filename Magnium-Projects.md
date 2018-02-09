@@ -25,7 +25,7 @@ This will probably be the main directory that will be used as it will contain al
 This is blank and is included in the project when it is first started. You can put any initialisation stuff in this file that you need for your project.
 
 ### index.js
-This file **MUST** be here for Magnium to work correctly as it is the file that is used to start and run and code that you create. Take a look at the default code that is used, as it should be easy to understand.
+This file **MUST** be here for Magnium to work correctly as it is the file that is used to start and run the code that you create. Take a look at the default code that is used, as it should be easy to understand.
 
 The important part of this file is that it MUST export a class or object derived from {Component} and it must have  at the minimum a function called **generateView()** that returns a valid Ti.UI component. The framework expects that index exports this class and that the generateView() exports a valid object as it uses this object to start the app.
 
