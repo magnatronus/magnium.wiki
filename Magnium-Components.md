@@ -4,7 +4,7 @@ As part of the Magnium framework and CLI there are a small set of Magnium suppli
 There is also a test project available that uses all of these components that can be downloaded and run for reference use.
 
 # Using the components
-To use any of the standard components just edit the projects config.json file (which by default is empty) and add the name of the component you want to the components array. This ensures that when the app is bult the listed components are copied to the correct place and included in the project code.
+To use any of the standard components just edit the projects *config.json* file (which by default is empty) and add the name of the component you want to the components array. This ensures that when the app is built the listed components are copied to the correct place and included in the project code.
 
 ```
 {
@@ -25,7 +25,7 @@ so to add the Loading Indicator and Stack Navigator components modify the config
 
 ```
 
-In your code you then reference a componet as if it where in a /components directory, for example"
+In your code you then reference a component as if it where in a /components directory, for example"
 
 ```
 import LoadingIndicator from '/components/loadingindicator'
