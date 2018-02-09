@@ -45,7 +45,7 @@ Most of the above should be familiar if you have already used Titanium and can b
 ## Structure
 All Magnium commands should be run from the workspace root directory as the workspace has a defined structure. This structure consists of a number of sub directories:
 
-- **projects**  - this is whee ALL the Magnium created projects are stored as sub directories. This is created when the first projects is created.
+- **projects**  - this is where ALL the Magnium created projects are stored as sub directories. This is created when the first projects is created.
 - **mag-build** - this is the Magnium intermediate build directory when a project is assembled and transpiled 
 - **titanium** - this is the final output of the Magnium build process and is where the standard Tianium classic project is created when the Magnium build is finished.
 
