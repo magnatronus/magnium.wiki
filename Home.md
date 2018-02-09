@@ -9,7 +9,9 @@ magnium-init
 
 to set up a new Magnium workspace. This should be done once for each workspace that you set up. After that you can create as many Magnium projects within the workspace that you want.
 
-# Workspace overview
+# The Magnium Workspace
+
+## Overview
 When you set up a workspace 2 files are generated at the root of the workspace
 
 * .magniumrc - this is a Magnium internal file and should not be edited, it holds the structure of the workspace
@@ -40,6 +42,12 @@ Most of the above should be familiar if you have already used Titanium and can b
 **appId** - the appId/bundleId that is added to the tiapp.xml is automatically created when generating a Magnium project. This uses a combination of the tidefaults.json appId and the name you give to the project (it just concatenates the values). So using the default settings shown above, if a new project is name **helloworld** . the initial bundle ID will become **uk.spiralarm.helloworld**
 
 
+## Structure
+All Magnium commands should be run from the workspace root directory as the workspace has a defined structure. This structure consists of a number of sub directories:
+
+- **projects**  - this is whee ALL the Magnium created projects are stored as sub directories. This is created when the first projects is created.
+- **mag-build** - this is the Magnium intermediate build directory when a project is assembled and transpiled 
+- **titanium** - this is the final output of the Magnium build process and is where the standard Tianium classic project is created when the Magnium build is finished.
 
 
 
