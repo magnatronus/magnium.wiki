@@ -12,7 +12,7 @@ There are 3 parameters that can be passed to the build command
 
 If no *--buildtype* is specified it will default to **full**.
 
-If no *--theme* is specified it will default to the blank *default.js* theme in the themes directory of the project
+If no *--theme* is specified it will default to the blank **default.js** theme in the themes directory of the project
 
 
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
