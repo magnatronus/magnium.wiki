@@ -35,6 +35,25 @@ import _ from '/system/static/underscore'
 ### Promises
 Magnium uses the Bluebird promises module.
 
+```
+import Promise from '/system/promises.core.min';
+
+class API {
+
+  exampleGet() {
+     return new Promise( (resolve, reject) => {
+        resolve({"ok": true});
+     });
+  }
+ 
+}
+
+export default API;
+```
+
+
+
+
 ### Backbone
 Magnium uses Backbone to provides a JavaScript based Eventing system for use throughout a Magnium app.  An example of this eventing system can be seen used in the Magnium Stack Navigator component and the Button Bar components.
 
