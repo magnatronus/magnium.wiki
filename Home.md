@@ -10,7 +10,7 @@ magnium-init
 to set up a new Magnium workspace. This should be done once for each workspace that you set up. After that you can create as many Magnium projects within the workspace that you want.
 
 # Framework Overview
-The Magnium framework  has been developed to be small, but with some built in features to help with development.
+The Magnium framework  has been developed to be small and lightweight, but with some built in features to help with development.
 
 ## Available Modules
 There a a few built in modules that are available in Magnium that can be referenced and used throughout an app.
