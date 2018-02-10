@@ -9,7 +9,7 @@ When you set up a workspace 2 files are generated at the root of the workspace
 * .magniumrc - this is a Magnium internal file and should not be edited, it holds the structure of the workspace
 * tidefaults.json - this contains a set of default values used when generating a new Magnium project
 
-## tidefaults.json
+### tidefaults.json
 When a new Magnium project is created the data in tidefaults.json is used. You can edit this data so that each time you create a new project it will set the project values to these presets. See below for an example of the default values.
 
 ```
