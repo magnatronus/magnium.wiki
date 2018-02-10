@@ -18,7 +18,7 @@ There a a few built in modules that are available in Magnium that can be referen
 ### moment.js
 To use moment just import and use as shown in the snippet below.
 
-``
+```
 import moment from '/system/static/moment'
 
 const now = new moment();
