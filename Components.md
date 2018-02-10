@@ -56,7 +56,7 @@ where ChildScreen is a reference to a class defining a window.
 
 ## Loading Indicator
 - component reference: **loadingindicator**
-- style override: ** loadingIndicatorStyle**
+- style override: **loadingIndicatorStyle**
 
 This is an iOS/Android component that displays a message to the user to inform them something is happening. It does this by opening a window with a transparent background over the top of the running app and displays a customisable message.
 
