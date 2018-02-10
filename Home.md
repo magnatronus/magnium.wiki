@@ -25,6 +25,10 @@ const now = new moment();
 ```
 ### underscore.js
 
+```
+import _ from '/system/static/underscore'
+```
+
 ### Promises
 Magnium uses the Bluebird promises module.
 
