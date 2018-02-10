@@ -35,6 +35,23 @@ import LoadingIndicator from '/components/loadingindicator'
 
 ## Stack Navigator
  - component reference: **stacknavigator**
+ - style override: **stackNavigatorStyle**
+
+Registered Events
+ - **MAGNIUM_STACKNAV_OPEN**
+ - **MAGNIUM_STACKNAV_CLOSE**
+
+This is a cross platform component (Android and iOS) that maintains a stack of window objects for application navigation. The iOS version is based on Titanium.UI.iOS.NavigationWindow and the Android version maintains a stack of windows.
+
+To add a window to the Stack Navigator and open it just dispatch a **MAGNIUM_STACKNAV_OPEN** event and pass in the window class to use.
+
+for example
+
+```
+Magnium.Dispatcher.trigger(Magnium.Events.evt.MAGNIUM_STACKNAV_OPEN, {window: ChildScreen}); 
+```
+
+where ChildScreen is a reference to a class defining a window.
 
 
 ## Loading Indicator
