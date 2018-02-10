@@ -1,3 +1,10 @@
+## Command
+
+```
+magnium-build --name{projectname} --buildtype {type}
+```
+
+
 To build a Magnium projects just use the project build command and pass in the name of the project to use.
 
 ```
