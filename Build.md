@@ -24,7 +24,7 @@ If an **app** build is specified the build directory is left intact and only the
 A **full** build is also required whenever you swap project builds to make sure you start off with a clean, correct build.
 
 ### Themes
-A Magnium project can have 0 or more theme files associated with it. This allows  an app to be reskinned just by specifying an alternate theme file when doing the initial build.
+A Magnium project can have 1 or more theme files associated with it. This allows  an app to be reskinned just by specifying an alternate theme file when doing the initial build.
 
 By default a Magnium project has a default theme file called **default.js** in the project **/themes** directory. This file is initially blank but can be populated if required. 
 
