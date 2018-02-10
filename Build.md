@@ -4,11 +4,11 @@
 magnium-build --name{projectname} --buildtype {type}
 ```
 
+## Overview
+There are 2 parameters that can be passed to the build command
+* --name - this is mandatory and tells Magnium which project to build
+* --buildtype - this is optional and denotes a full, clean build  or an app build (**full, app**)
 
-To build a Magnium projects just use the project build command and pass in the name of the project to use.
+If no *--buildtype is specified it will default to **full*.
 
-```
-magnium-build --name helloworld
-```
-
-This example will do a full build on the **helloworld** project.
+The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
