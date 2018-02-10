@@ -11,6 +11,7 @@ There are 3 parameters that can be passed to the build command
 * --theme - this is an optional param where you can specify an alternative theme file
 
 If no *--buildtype* is specified it will default to **full**.
+
 If no *--theme* is specified it will default to the blank *default.js* theme in the themes directory of the project
 
 
