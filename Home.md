@@ -52,7 +52,7 @@ Magnium.Dispatcher.on(Magnium.Events.evt.THIS_IS_MY_CUSTOM_EVENT, (evt) => {
 Magnium.Dispatcher.trigger(Magnium.Events.evt.THIS_IS_MY_CUSTOM_EVENT, {});
 ```
 
-The registerEvent command tracks unique event names and will not keep multiple copies of events, i.e. if ypur register 2 events with the same name the last will replace the first.
+The registerEvent command tracks unique event names and will not keep multiple copies of events, i.e. if you register 2 events with the same name the last will replace the first.
 
 Also for the system to work an event **MUST** be registered before it is referenced.
 
