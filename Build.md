@@ -15,3 +15,10 @@ If no *--theme* is specified it will default to the blank *default.js* theme in 
 
 
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
+
+## Themes
+A Magnium project can have 0 or more theme file associated with it. This allows  an app to be reskinned just by specifying an alternate theme file when doing the initial build.
+
+By default a Magnium project has a default theme file called **default.js** in the project **/themes** directory. This file is initially blank but can be populated if required. 
+
+For an example of a project that uses the theme file take a look at the [Component Demo]https://github.com/magnatronus/componentdemo) repo. This uses a theme file for skinning and setting  the common attributes for the windows used as well as the skinning of the Magnium provided components.
