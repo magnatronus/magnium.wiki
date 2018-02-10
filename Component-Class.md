@@ -1,0 +1,1 @@
+The { Component } class included with Magnium can be extended and used to define other components, windows, Views or anything else. Basically as long as the generateView() method is defined and returns a Titanium UI component is should work fine.
