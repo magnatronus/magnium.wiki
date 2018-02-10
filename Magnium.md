@@ -13,4 +13,10 @@ import Magnium from '/system/magnium'
 * **isTablet** - true if running on a tablet device
 * **screenSize()** - this return the screen height and width as a JSON object
 
+## Magnium.Globals
+Somewhere to store and reference global values if you need them.
+
+```
+Magnium.Globals.username = "fred";
+```
 
