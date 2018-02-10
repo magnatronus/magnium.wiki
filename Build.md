@@ -28,4 +28,4 @@ A Magnium project can have 1 or more theme files associated with it. This allows
 
 By default a Magnium project has a default theme file called **default.js** in the project **/themes** directory. This file is initially blank but can be populated if required. 
 
-For an example of a project that uses the theme file take a look at the [Component Demo]https://github.com/magnatronus/componentdemo) repo. This uses a theme file for skinning and setting  the common attributes for the windows used as well as the skinning of the Magnium provided components.
+For an example of a project that uses the theme file take a look at the [Component Demo](https://github.com/magnatronus/componentdemo) repo. This uses a theme file for skinning and setting  the common attributes for the windows used as well as the skinning of the Magnium provided components.
