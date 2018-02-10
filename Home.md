@@ -12,6 +12,9 @@ to set up a new Magnium workspace. This should be done once for each workspace t
 # Framework Overview
 The Magnium framework  has been developed to be small and lightweight, but with some built in features to help with development.
 
+It comes with a few standard built in modules (such as moment and underscore) as well as the main Magnium module that defines the default Magnium object as well as the [Component class](https://github.com/magnatronus/magnium/wiki/The-%7BComponent%7D-Class).
+
+
 ## Available Modules
 There a a few built in modules that are available in Magnium that can be referenced and used throughout an app.
 
