@@ -6,7 +6,7 @@ import Magnium from '/system/magnium'
 
 **Magnium** exposes a few helper function as well as a *Global* object and an Eventing System built around backbone.js.
 
-##Helper functions and attributes
+## Helper functions and attributes
 
 * isIOS - true if running on iPhone or iPad
 * isAndroid - true if running on an Android device
