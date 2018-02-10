@@ -1,3 +1,8 @@
+## Command
+```
+magnium-init
+```
+
 ## Overview
 When you set up a workspace 2 files are generated at the root of the workspace
 
