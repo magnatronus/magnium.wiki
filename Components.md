@@ -56,6 +56,26 @@ where ChildScreen is a reference to a class defining a window.
 
 ## Loading Indicator
 - component reference: **loadingindicator**
+- style override: ** loadingIndicatorStyle**
+
+This is an iOS/Android component that displays a message to the user to inform them something is happening. It does this by opening a window with a transparent background over the top of the running app and displays a customisable message.
+
+An example of using this is shown below.
+
+```
+import LoadingIndicator from '/components/loadingindicator'
+```
+
+then in code somewhere it could be used 
+
+```
+const loader = new LoadingIndicator({text:"Loading Preferences Screen. Please Wait....."}).view;
+loader.open();
+// do something here that take a while
+loader.close();
+```
+
+ 
 
 ## Button Bar
 - component reference: **buttonbar**
