@@ -24,6 +24,30 @@ If this method is defined in the derived class it will be run before anything el
 ## generateView()
 When extending **Component** this is the one method that MUST be defined. It is used to construct the component view and it MUST return a valid Ti.UI component.
 
+```
+import { Component } from '/system/magnium';
+
+class MyButton extends Component {
+
+   // the only method required in and extended Component
+   generateView() {
+     const button = Ti.U.createButton(styles.buttonStyle);
+     return button;
+   }
+
+}
+
+const styles = {
+  buttonStyle: {
+    title: "My Button",
+    height: 45,
+    width: 200 
+  }
+};
+
+export default MyButton;
+```
+
 ## afterView()
 If this method exists in the class it is run after the view has been constructed.
 
