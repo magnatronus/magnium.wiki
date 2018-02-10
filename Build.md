@@ -16,7 +16,14 @@ If no *--theme* is specified it will default to the blank *default.js* theme in 
 
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
 
-## Themes
+### Buildtype
+By default the **buildtype** for a project is always full. This means it will clean and re-create the complete build directory each time, copying all the required files.
+
+If an **app** build is specified the build directory is left intact and only the source code file of the project are re-copied and transpiled. This saves some time in not copying assets, tiapp.xml and other support files that change less frequently. You just need to remember that if you add or updates things like assets, modules or modify the tiapp.xml it should always be followed by a full build.
+
+A **full** build is also required whenever you swap project builds to make sure you start off with a clean, correct build.
+
+### Themes
 A Magnium project can have 0 or more theme files associated with it. This allows  an app to be reskinned just by specifying an alternate theme file when doing the initial build.
 
 By default a Magnium project has a default theme file called **default.js** in the project **/themes** directory. This file is initially blank but can be populated if required. 
