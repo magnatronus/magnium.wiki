@@ -1,7 +1,7 @@
 ## Command
 
 ```
-magnium-build --name{projectname} --buildtype {type}
+magnium-build --name {projectname} --buildtype {type}
 ```
 
 ## Overview
