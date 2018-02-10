@@ -8,9 +8,9 @@ import Magnium from '/system/magnium'
 
 ## Helper functions and attributes
 
-* isIOS - true if running on iPhone or iPad
-* isAndroid - true if running on an Android device
-* isTablet - true if running on a tablet device
-* screenSize() - this return the screen height and width as a JSON object
+* **isIOS** - true if running on iPhone or iPad
+* **isAndroid** - true if running on an Android device
+* **isTablet** - true if running on a tablet device
+* **screenSize()** - this return the screen height and width as a JSON object
 
 
