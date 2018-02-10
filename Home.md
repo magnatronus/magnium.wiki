@@ -1,7 +1,7 @@
 # CLI Introduction
 The Magnium CLI has been built to allow the development of Titanium based mobile applications using ES6. It allows you to use classes, Promises, arrow function, spreaders and template strings.
 
-Magnium uses the concept of a workspace that can contain 1 or more Magnium based projects. This starts with a new directory where you use
+Magnium uses the concept of a [workspace](https://github.com/magnatronus/magnium/wiki/Workspace) that can contain 1 or more Magnium based projects. This starts with a new directory where you use
 
 ```
 magnium-init
