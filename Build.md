@@ -18,7 +18,7 @@ If no *--theme* is specified it will default to the blank **default.js** theme i
 
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
 
-### ttype
+### Build type
 By default the **type** for a project is always full. This means it will clean and re-create the complete build directory each time, copying all the required files.
 
 If an **app** build is specified the build directory is left intact and only the source code file of the project are re-copied and transpiled. This saves some time in not copying assets, tiapp.xml and other support files that change less frequently. You just need to remember that if you add or updates things like assets, modules or modify the tiapp.xml it should always be followed by a full build.
