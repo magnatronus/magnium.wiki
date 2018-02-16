@@ -4,7 +4,7 @@ The Magnium CLI has been built to allow the development of Titanium based mobile
 Magnium uses the concept of a [workspace](https://github.com/magnatronus/magnium/wiki/Workspace) that can contain 1 or more Magnium based projects. This starts with a new directory where you use
 
 ```
-magnium-init
+magnium init
 ```
 
 to set up a new Magnium workspace. This should be done once for each workspace that you set up. After that you can create as many Magnium projects within the workspace that you want.
