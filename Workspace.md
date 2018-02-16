@@ -1,6 +1,6 @@
 ## Command
 ```
-magnium-init
+magnium init
 ```
 
 ## Overview
