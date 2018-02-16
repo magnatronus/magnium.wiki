@@ -1,7 +1,7 @@
 ## Command
 
 ```
-magnium build {projectname} --type {type} -theme {themename}
+magnium build {projectname} --type {type} --theme {themename}
 ```
 
 ## Overview
