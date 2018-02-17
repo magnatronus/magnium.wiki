@@ -67,7 +67,7 @@ Magnium.Events.registerEvent('THIS_IS_MY_CUSTOM_EVENT');
 
 // Set up a listener for the registered event
 Magnium.Dispatcher.on(Magnium.Events.evt.THIS_IS_MY_CUSTOM_EVENT, (evt) => {
-  console.log("Do something with the event here);
+  console.log("Do something with the event here");
 });
 
 // And to trigger the event (passing a JSON based payload)
