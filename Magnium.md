@@ -34,7 +34,7 @@ Magnium.Events.registerEvent("MY_TEST_EVENT");
 Once this event type has been registered any other part of your code can trigger the event and pass a payload, for example:
 
 ```
-Magnium.Dispatcher.trigger(Magnium.Events.evt.MY_TEST_EVENT,{id:1, "name:"fred});
+Magnium.Dispatcher.trigger(Magnium.Events.evt.MY_TEST_EVENT,{id:1, "name:"fred"});
 ```
 
 And any part of your code can register to listen for this event:
