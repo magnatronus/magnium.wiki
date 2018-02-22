@@ -12,6 +12,7 @@ import Magnium from '/system/magnium'
 * **isAndroid** - true if running on an Android device
 * **isTablet** - true if running on a tablet device
 * **screenSize()** - this return the screen height and width as a JSON object
+* **screenCaps()** - log out the *Ti.Platform.displayCaps* info
 
 ## Magnium.Globals
 Somewhere to store and reference global values if you need them.
