@@ -31,5 +31,8 @@ The important part of this file is that it MUST export a class or object derived
 
 For this reason the generateView() in index usually returns a window object as this is the start object of most(but not all) Titanium apps.
  
+## Override the Default behaviour
+Although the framework automatically uses the index.js file to start an app the process can be overridden. The main start up process looks for and uses a file call app.js. THis file is automatically added when the build process is run.
+If you want to customise how the app is started then just provide you own app.js at the root of your source /app dir. As the app dir is copied *AFTER* the framework files in a build any provided app.js will overwrite the system provided one.
 
 
