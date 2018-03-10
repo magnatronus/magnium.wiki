@@ -34,9 +34,9 @@ For this reason the generateView() in index usually returns a window object as t
 ## Override the Default behaviour
 
 ### Default 
-By default the project **index.js** file is used as the start up file. This is done as another framework file (**app.js**) is added to a project automatically at build time, this file looks for and uses **index.js**.
+By default the project **index.js** file is used as the start up file. This is done as another framework file (**app.js**) is added to a project automatically at build time which looks for and uses **index.js**.
 
-### Overriding
+### Override Startup
 If you want to customise how the app is started then just provide you own **app.js** at the root of your source */app* dir. As the app dir is copied *AFTER* the framework files in a build any provided **app.js** will overwrite the system provided one and give you the ability to generate your own start up sequence.
 
 
