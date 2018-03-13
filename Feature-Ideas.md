@@ -9,4 +9,4 @@ As I use VSC I have a test plugin that can be used to run the Magnium CLI as wel
 ## XML/JSX like code for the view definition
 I did start the generateView() method using a JSX like syntax, but that would require developing a custom babel plugin so I started just defining the UI in code.  This is the feature I would like most to see added, but it is probably the most complex to do.
 
-I have started to look at this and branched a version of Magnium for testing [here]https://github.com/magnatronus/magnium/tree/msx)
+I have started to look at this and branched a version of Magnium for testing [here](https://github.com/magnatronus/magnium/tree/msx)
