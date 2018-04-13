@@ -15,6 +15,10 @@ There are 3 main directories in a Magnium project:
  * **assets** - these are all the assets for the project (images, files etc.)
  * **themes** - this will have a default.js theme in and is where you can create skins for your project
 
+
+## support directory
+This is a *new*, optional directory that I have added. The reason for this is, in my case, to hold a distro.p12 file that I use for signing Android projects on production builds.  Any files found in this optional directoru will be copied to  the root of the final **titanium** out dir.
+
 ## app directory
 This will probably be the main directory that will be used as it will contain all you Magnium source code for your project. By default it will contain 2 files
 
