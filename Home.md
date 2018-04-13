@@ -33,10 +33,10 @@ import _ from '/system/static/underscore'
 ```
 
 ### Promises
-Magnium uses the Bluebird promises module.
+Magnium uses the Bluebird promises module - ** this module will be deprecated in the near future . as it is not required - Promises will work out of the box **
 
 ```
-import Promise from '/system/promises.core.min';
+import Promise from '/system/promises.core.min'; // this line is NO longer needed
 
 class API {
 
