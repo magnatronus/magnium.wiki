@@ -18,7 +18,7 @@ If no *--theme* is specified it will default to the blank **default.js** theme i
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
 
 ### CI Building
-To use the Magnium build command in a CI system just pass in the **--ci** flag. This will tell the build to run within the passed in workspace rather than the standard Magnium project  build directory.
+To use the Magnium build command in a CI system just pass in the **--ci** flag. This will tell the build to run within the passed in *workspace* rather than the standard Magnium project  build directory.
 
 A Jenkins example Shell Build command would be:
 
