@@ -24,7 +24,7 @@ A Jenkins example Shell Build command would be:
 
 ```
 echo "Running Magnium Build...."
-mag build {$WORKSPACE} --ci
+mag build "$WORKSPACE" --ci
 ```
 
 This forces the transpiled build directory to be consistently created as a child directory of the workspace called **mag-build**. From here  you can then build the actual Titanium project using the *ti CLI*.
