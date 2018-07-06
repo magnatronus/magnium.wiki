@@ -1,7 +1,7 @@
 ## Command
 
 ```
-magnium build {projectname} --theme {themename}
+magnium build {projectname} --theme {themename} . --ci
 ```
 
 ## Overview
@@ -9,12 +9,27 @@ The only required option is to pass in the name of the project to build, the oth
 
 The optional parameters are:
 * --theme - this is an optional param where you can specify an alternative theme file
+* --ci - this allows the build to run with a CI system such as Jenkins
 
 
 If no *--theme* is specified it will default to the blank **default.js** theme in the themes directory of the project
 
 
 The build will assemble the Titanium classic project into the correct structure and transpile the code.  The output of this process can be found in the **titanium** workspace directory.
+
+### CI Building
+To use the Magnium build command in a CI system just pass in the **--ci** flag. This will tell the build to run within the passed in workspace rather than the standard Magnium project  build directory.
+
+A Jenkins example Shell Build command would be:
+
+```
+echo "Running Magnium Build...."
+mag build {$WORKSPACE} --ci
+```
+
+This forces the transpiled build directory to be consistently created as a child directory of the workspace called **mag-build**. From here  you can then build the actual Titanium project using the *ti CLI*.
+
+
 
 ### Themes
 Themes have been updated in 1.2.1 so that rather than just a **{theme}.js** file a directory is now used to provide alternate themes for a project.
