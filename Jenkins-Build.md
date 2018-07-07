@@ -26,6 +26,7 @@ mag assets --dir "$WORKSPACE/mag-build"
 This will generate a standard set of Android assets(app icons and Splash screens) in the **mag-build** directory using the project DefaultIcon.png.
 
 ```
-
+echo "Generate Titanium Android App..."
+ti build -p android --log-level info --target dist-playstore --keystore "$WORKSPACE/mag-build/distro.p12" --store-password 12345678 -d "$WORKSPACE/mag-build" -O "./dist"
 ```
 
