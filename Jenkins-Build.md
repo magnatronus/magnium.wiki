@@ -7,10 +7,13 @@ For the Hockeyapp upload you will need to add the Hckeyapp Jenkins plugin.
 ## Steps
 Create a new Freestyle project then add the following steps.
 
-1. In the **Source Code Management** section set up the GIT repo details to obtain the code/branch you want to use.
+### Source Code Management
+In this section set up the GIT repo details to obtain the code/branch you want to use.
 
-2. In the **Build** section add the following 3 *Execute Shell* commands in the shown order.
+### Build
+In this section add the following 3 *Execute Shell* commands in the shown order.
 
+#### Execute shell
 ```
 echo "Running Magnium Project Build......"
 mag build "$WORKSPACE" --ci
@@ -18,6 +21,7 @@ mag build "$WORKSPACE" --ci
 
 The Magnium CLI will build the project in the specified workspace into a sub directory called **mag-build**
 
+#### Execute shell
 ```
 echo "Generating Android Assets...."
 mag assets --dir "$WORKSPACE/mag-build"
@@ -25,8 +29,12 @@ mag assets --dir "$WORKSPACE/mag-build"
 
 This will generate a standard set of Android assets(app icons and Splash screens) in the **mag-build** directory using the project DefaultIcon.png.
 
+#### Execute shell
 ```
 echo "Generate Titanium Android App..."
 ti build -p android --log-level info --target dist-playstore --keystore "$WORKSPACE/mag-build/distro.p12" --store-password 12345678 -d "$WORKSPACE/mag-build" -O "./dist"
 ```
+
+This last step uses the Ti CLI to generate a build suitable for upload to Hockeyapp in a **dist** directory in the project Workspace.
+
 
