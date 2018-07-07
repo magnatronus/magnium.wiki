@@ -37,4 +37,11 @@ ti build -p android --log-level info --target dist-playstore --keystore "$WORKSP
 
 This last step uses the Ti CLI to generate a build suitable for upload to Hockeyapp in a **dist** directory in the project Workspace.
 
+### Post-build Actions
+In this section add an **Upload to Hockeyapp** action, fill in the details to upload to Hockeyapp using
+
+- **dist/*.apk**
+
+as the App file entry.
+
 
