@@ -1,3 +1,31 @@
-## Overview
+Magnium, as of version *1.2.5*, has be updated so that it can be used in a Jenkins build. This page gives an example of how this can be set up, taking a Magnium project from SCM, tranpiling it , generating any assets required, building it with  the Titanium CLI and then uploading it to Hockeyapp.
 
-Magnium, as of version *1.2.5*, has be updated so that it can be used in a Jenkins build. This page gives an example of how this can be set up.
+This will take the form of a Jenkins FreeStyle project and follows a project that I have already set up for an Android Magnium app.
+
+For the Hockeyapp upload you will need to add the Hckeyapp Jenkins plugin.
+
+## Steps
+Create a new Freestyle project then add the following steps.
+
+1. In the **Source Code Management** section set up the GIT repo details to obtain the code/branch you want to use.
+
+2. In the **Build** section add the following 3 *Execute Shell* commands in the shown order.
+
+```
+echo "Running Magnium Project Build......"
+mag build "$WORKSPACE" --ci
+```
+
+The Magnium CLI will build the project in the specified workspace into a sub directory called **mag-build**
+
+```
+echo "Generating Android Assets...."
+mag assets --dir "$WORKSPACE/mag-build"
+```
+
+This will generate a standard set of Android assets(app icons and Splash screens) in the **mag-build** directory using the project DefaultIcon.png.
+
+```
+
+```
+
