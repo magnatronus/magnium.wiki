@@ -1,4 +1,4 @@
-Magnium, as of version **1.2.5**, has been updated so that it can be used in a Jenkins build. This page gives an example of how this can be set up, taking a Magnium project from SCM, tranpiling it , generating any assets required, building it with  the Titanium CLI and then uploading it to Hockeyapp.
+Magnium, as of version **1.2.5**, has been updated so that it can be used in a Jenkins build. This page gives an example of how this can be set up, taking a Magnium project from SCM, transpiling it , generating any assets required, building it with  the Titanium CLI and then uploading it to Hockeyapp.
 
 This will take the form of a Jenkins FreeStyle project and follows a project that I have already set up for an Android Magnium app.
 
