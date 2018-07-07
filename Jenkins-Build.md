@@ -46,6 +46,7 @@ In this section add an **Upload to Hockeyapp** action, fill in the details to up
 
 as the App file entry.
 
+## Run the Build
 All being well, when the build is run it should get the requested source from your SCM repo, transpile it using the Magnium CLI, generate any required Android assets then use the Titanium CLI to generate the Android app.
 
 When the build is done it will copy it to Hockyapp.
