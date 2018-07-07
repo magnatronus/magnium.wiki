@@ -2,7 +2,7 @@ Magnium, as of version **1.2.5**, has been updated so that it can be used in a J
 
 This will take the form of a Jenkins FreeStyle project and follows a project that I have already set up for an Android Magnium app.
 
-For the Hockeyapp upload you will need to add the Hckeyapp Jenkins plugin.
+For the Hockeyapp upload you will need to add the Hockeyapp Jenkins plugin.
 
 ## Steps
 Create a new Freestyle project then add the following steps.
@@ -29,7 +29,7 @@ mag assets --dir "$WORKSPACE/mag-build"
 
 This will generate a standard set of Android assets(app icons and Splash screens) in the **mag-build** directory using the project DefaultIcon.png.
 
-**NB: This step is optional, as you may have your assets already included in your project. And the [TIcons](http://ticons.fokkezb.nl/) module needs to be installed for it to work correctly.
+**NB:** This step is optional, as you may have your assets already included in your project. And the [TIcons](http://ticons.fokkezb.nl/) module needs to be installed for it to work correctly.
 
 #### Execute shell
 ```
